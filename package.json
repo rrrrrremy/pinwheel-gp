@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "name": "pinwheel-gp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8"
+  },
+  "devDependencies": {
+    "three": "0.180.0",
+    "peerjs": "1.5.5"
+  }
+}
